@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+dist/
+
+# Environment
+.env
+
+# RAG Data & Database (Excluded for user-specific data)
+data-sources/*
+index/*
+
+# System
+.DS_Store
+Thumbs.db

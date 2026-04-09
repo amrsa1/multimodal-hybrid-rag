@@ -1,0 +1,37 @@
+{
+  "name": "multimodal-hybrid-rag",
+  "version": "1.0.0",
+  "main": "index.js",
+  "author": "Amr Salem",
+  "keywords": [
+    "RAG",
+    "AI",
+    "Multimodal",
+    "Gemini",
+    "Ollama",
+    "TypeScript",
+    "FAISS"
+  ],
+  "type": "module",
+  "scripts": {
+    "ingest": "npx tsx ingest.ts",
+    "chat": "npx tsx chat.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^1.48.0",
+    "chalk": "^5.6.2",
+    "dotenv": "^17.4.1",
+    "faiss-node": "^0.5.1",
+    "fs-extra": "^11.3.4",
+    "mammoth": "^1.12.0",
+    "ollama": "^0.6.3",
+    "ora": "^9.3.0",
+    "pdf-parse": "^2.4.5"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^25.5.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.4.5"
+  }
+}
